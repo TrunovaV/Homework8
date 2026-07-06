@@ -65,7 +65,7 @@ public class Main {
 
         System.out.println("Задача 4");
         for (int index = 0; index < nomber.length; index++) {
-            if (index % 2 == 0) {
+            if (nomber[index] % 2 != 0) {
                 nomber[index]++;
             }
             if (index == nomber.length - 1) {
